@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cinemax</title>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="Cine_page.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header class="header">
+    <div class="logo">
+      <img src="./cinemax_recursos/Nombre.png" alt="">
+    </div>
+    <nav class="nav">
+      <a href="#" class="active">Inicio</a>
+      <a href="#">Cartelera</a>
+      <a href="#">Películas</a>
+      <a href="#">Promos</a>
+      <a href="#">Contacto</a>
+    </nav>
+    <div class="icons">
+      <i class="fa-solid fa-magnifying-glass"></i>
+      <i class="fa-regular fa-user"></i>
+      <a href="#" id="cuenta">Mi cuenta</a>
+    </div>
+  </header>
+
+
+  <section class="hero">
+    <div class="overlay"></div>
+    <div class="content">
+      <h1>
+        VIVE LA <br>
+        EXPERIENCIA <br>
+        DEL CINE
+      </h1>
+      <p>Disfruta las mejores películas en pantalla gigante.</p>
+      <button>VER CARTELERA</button>
+    </div>
+  </section>
+
+
+  <section class="movies">
+    <div class="title">
+      <h2>CARTELERA</h2>
+      <a href="#">Ver todas</a>
+    </div>
+
+    <div id="carruselPeliculas" class="carousel slide" data-bs-ride="carousel">
+
+      <div class="carousel-inner">
+
+        <div class="carousel-item active">
+          <div class="cards-bs">
+            <div class="card">
+              <img src="./Peliculas/pelicula (1).png">
+              <div class="info">
+                <h3>ARCANE SEASON ONE</h3>
+                <span>Animación</span>
+                <div class="hours">
+                  <p>12:00</p>
+                  <p>18:00</p>
+                  <p>13:00</p>
+                </div>
+                <button>Comprar</button>
+              </div>
+            </div>
+            <div class="card">
+              <img src="./Peliculas/pelicula (2).png">
+              <div class="info">
+                <h3>OPPENHEIMER</h3>
+                <span>Documental</span>
+                <div class="hours">
+                  <p>11:00</p>
+                  <p>15:00</p>
+                  <p>19:00</p>
+                </div>
+                <button>Comprar</button>
+              </div>
+            </div>
+            <div class="card">
+              <img src="./Peliculas/pelicula (3).png">
+              <div class="info">
+                <h3>SCREAM</h3>
+                <span>Terror / Suspenso</span>
+                <div class="hours">
+                  <p>11:00</p>
+                  <p>14:00</p>
+                  <p>18:00</p>
+                </div>
+                <button>Comprar</button>
+              </div>
+            </div>
+            <div class="card">
+              <img src="./Peliculas/pelicula (4).png">
+              <div class="info">
+                <h3>THE CONJURING</h3>
+                <span>Terror</span>
+                <div class="hours">
+                  <p>12:30</p>
+                  <p>15:30</p>
+                  <p>18:30</p>
+                </div>
+                <button>Comprar</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class="cards-bs">
+            <div class="card">
+              <img src="./Peliculas/pelicula (5).png">
+              <div class="info">
+                <h3>FLOW</h3>
+                <span>Animación</span>
+                <div class="hours">
+                  <p>14:00</p>
+                  <p>17:00</p>
+                  <p>20:00</p>
+                </div>
+                <button>Comprar</button>
+              </div>
+            </div>
+            <div class="card">
+              <img src="./Peliculas/pelicula (6).png">
+              <div class="info">
+                <h3>DOCTOR STRANGE</h3>
+                <span>Acción</span>
+                <div class="hours">
+                  <p>14:00</p>
+                  <p>17:00</p>
+                  <p>20:00</p>
+                </div>
+                <button>Comprar</button>
+              </div>
+            </div>
+            <div class="card">
+              <img src="./Peliculas/pelicula (7).png">
+              <div class="info">
+                <h3>DEADPOOL</h3>
+                <span>Comedia</span>
+                <div class="hours">
+                  <p>14:00</p>
+                  <p>17:00</p>
+                  <p>20:00</p>
+                </div>
+                <button>Comprar</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <button class="carousel-control-prev" type="button" data-bs-target="#carruselPeliculas" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carruselPeliculas" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carruselPeliculas" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#carruselPeliculas" data-bs-slide-to="1"></button>
+      </div>
+
+    </div>
+  </section>
+
+
+  <section class="about">
+    <div class="about-left">
+      <h2>CINEMAX: MÁS QUE UN <span>CINE</span></h2>
+      <p>Disfruta de la mejor tecnología en sonido e imagen, salas cómodas y una experiencia inolvidable.</p>
+      <div class="feature">
+        <div class="feat-icon">
+          <i class="fa-solid fa-display"></i>
+        </div>
+        <div class="feat-text">
+          <h4>Salas 100% digitales</h4>
+          <p>Calidad de imagen y sonido de última generación.</p>
+        </div>
+      </div>
+      <div class="feature">
+        <div class="feat-icon">
+          <i class="fa-solid fa-couch"></i>
+        </div>
+        <div class="feat-text">
+          <h4>Comodidad total</h4>
+          <p>Butacas reclinables y espacios premium.</p>
+        </div>
+      </div>
+      <div class="feature">
+        <div class="feat-icon">
+          <i class="fa-solid fa-bowl-food"></i>
+        </div>
+        <div class="feat-text">
+          <h4>Alimentos y bebidas</h4>
+          <p>La mejor variedad para tu experiencia.</p>
+        </div>
+      </div>
+      <button class="btn-outline">CONOCE MÁS</button>
+    </div>
+    <div class="about-right">
+      <img src="cinemax_recursos/salacinemax.jpg" alt="Sala Cinemax">
+    </div>
+  </section>
+
+
+  <section class="auth">
+    <div class="container-fluid p-0">
+      <div class="row g-0">
+
+        <div class="col-12 col-md-6 auth-box">
+          <div class="auth-title">
+            <i class="fa-regular fa-user"></i>
+            <h3>INICIAR SESIÓN</h3>
+          </div>
+          <div class="mb-3">
+            <label class="form-label-cin">Correo electrónico</label>
+            <input type="email" class="form-control cin-input" placeholder="ejemplo@correo.com">
+          </div>
+          <div class="mb-3">
+            <label class="form-label-cin">Contraseña</label>
+            <input type="password" class="form-control cin-input" placeholder="••••••••••">
+          </div>
+          <div class="check-row">
+            <div class="form-check">
+              <input class="form-check-input cin-check" type="checkbox" id="recordarme">
+              <label class="form-check-label text-secondary" for="recordarme">Recordarme</label>
+            </div>
+            <a href="#" class="text-danger text-decoration-none" style="font-size:12px">¿Olvidaste tu contraseña?</a>
+          </div>
+          <button class="btn btn-red w-100">INGRESAR</button>
+          <p class="auth-footer">¿No tienes cuenta? <a href="#">Regístrate aquí</a></p>
+        </div>
+
+        <div class="col-12 col-md-6 auth-box">
+          <div class="auth-title">
+            <i class="fa-regular fa-user"></i>
+            <h3>REGISTRARSE</h3>
+          </div>
+          <div class="mb-3">
+            <label class="form-label-cin">Nombre completo</label>
+            <input type="text" class="form-control cin-input" placeholder="Tu nombre">
+          </div>
+          <div class="row g-2 mb-3">
+            <div class="col-12 col-sm-6">
+              <label class="form-label-cin">Correo electrónico</label>
+              <input type="email" class="form-control cin-input" placeholder="ejemplo@correo.com">
+            </div>
+            <div class="col-12 col-sm-6">
+              <label class="form-label-cin">Contraseña</label>
+              <input type="password" class="form-control cin-input" placeholder="Crea una contraseña">
+            </div>
+          </div>
+          <button class="btn btn-red w-100">REGISTRARSE</button>
+          <p class="auth-footer">¿Ya tienes cuenta? <a href="#">Iniciar sesión</a></p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="foot-brand">
+        <img src="./cinemax_recursos/Nombre.png" alt="Cinemax" class="foot-logo-img">
+        <p>© 2026 Cinemax. Todos los derechos reservados.</p>
+      </div>
+      <div>
+        <h4>ENLACES</h4>
+        <ul>
+          <li><a href="#">Inicio</a></li>
+          <li><a href="#">Cartelera</a></li>
+          <li><a href="#">Nosotros</a></li>
+          <li><a href="#">Servicios</a></li>
+          <li><a href="#">Contacto</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>AYUDA</h4>
+        <ul>
+          <li><a href="#">Preguntas frecuentes</a></li>
+          <li><a href="#">Términos y condiciones</a></li>
+          <li><a href="#">Política de privacidad</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>SÍGUENOS</h4>
+        <div class="socials">
+          <a href="#" class="soc fb"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="soc ig"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="soc tw"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#" class="soc tk"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar">
+      © 2026 Cinemax — Todos los derechos reservados
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
